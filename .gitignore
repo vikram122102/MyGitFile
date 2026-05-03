@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+.env
+ragas_evaluation.py
+ragas_results.csv
+ragas_results.json
